@@ -238,11 +238,12 @@ const HomePage = () => {
             ))}
             <div className="ml-4">
               <Button
+                asChild
                 variant="default"
                 size="sm"
                 className="font-body rounded-full px-6 bg-accent text-accent-foreground hover:bg-accent/90 shadow-gold"
               >
-                Login
+                <Link href="/login">Login</Link>
               </Button>
             </div>
           </div>
@@ -283,11 +284,12 @@ const HomePage = () => {
                   </a>
                 ))}
                 <Button
+                  asChild
                   variant="default"
                   size="sm"
                   className="w-fit font-body mt-3 rounded-full px-6 bg-accent text-accent-foreground hover:bg-accent/90 cursor-pointer"
                 >
-                  Login
+                  <Link href="/login">Login</Link>
                 </Button>
               </div>
             </motion.div>
